@@ -1,0 +1,8 @@
+LLM conversation history
+========================
+[2026-12-10 10:27:30] You: What is my career goal?
+[2026-12-10 10:27:30] Assistant: Your career goal is to become a DevOps engineer.
+
+[2026-12-10 10:35:47] You: hello my name?
+[2026-12-10 10:35:47] Assistant: Hello Sudharsini R! Nice to meet you. My name is an AI assistant, and I don't have a personal name, but I'm here to help you with any questions or topics you'd like to discuss. Technology is a fascinating field, and I'm happy to learn and explore it with you! What's on your mind? Would you like to ask a question or start a conversation about tech?
+
